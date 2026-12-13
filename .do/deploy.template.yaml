@@ -1,0 +1,12 @@
+spec:
+  name: aint-guide
+  region: lon
+  static_sites:
+  - name: aint-guide
+    git:
+      repo_clone_url: https://github.com/doc-jawwad/aint-digitalocean.git
+      branch: main
+    output_dir: /
+    index_document: index.html
+    routes:
+    - path: /
